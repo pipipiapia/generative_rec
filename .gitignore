@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pt
+*.pth
+data/ml-20m/
+data/ml-1m/
+runs/
+*.log
+.venv/
+venv/
